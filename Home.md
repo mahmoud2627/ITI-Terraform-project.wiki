@@ -5,7 +5,9 @@ This Terraform setup provisions a highly available web application infrastructur
 
 ## Applied Concepts
   1- Work on "dev" workspace.
-  2- Terraform Modules.
+
+  2- Terraform Modules.\
+
   3- Remote bucket for statefile.
   4- DynamoDB State Locking.
   5- Datasource to get the image id for ec2.
